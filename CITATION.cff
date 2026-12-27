@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below and cite the background works listed in ATTRIBUTION.md."
+title: "Project Newton Milestone 2: Dual-Kernel Proof-Carrying Code Verifier Gate (Lean 4 + nanoda)"
+type: software
+authors:
+  - name: "Insulin River LLC"
+repository-code: "https://github.com/InsulinRiver/project-newton-m2"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-26"
+keywords:
+  - Lean 4
+  - proof-carrying code
+  - dual-kernel verification
+  - nanoda
+  - formal verification
+references:
+  - type: article
+    authors:
+      - family-names: Critch
+        given-names: Andrew
+    title: "A Parametric Resource Bound for Löb's Theorem"
+    journal: "Journal of Symbolic Logic"
+    volume: 84
+    issue: 4
+    start: 1368
+    end: 1381
+    year: 2019

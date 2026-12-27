@@ -1,0 +1,17 @@
+Project Newton — Milestone 2: Dual-Kernel Proof-Carrying Code Verifier Gate
+Copyright 2026 Insulin River LLC
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+THIRD-PARTY NOTICES
+
+All components below are pinned for exact reproducibility. None is bundled in this package.
+
+| Component | Source / pinned commit | License | Bundled here? |
+|---|---|---|---|
+| Lean 4 (including the Lean 4 `Init` library) | leanprover/lean4 v4.33.1 (819816b2e0a3bf405af45ae5c7af2491d8f5bee6) | Apache-2.0 | No (installed via elan) |
+| lean4export | leanprover/lean4export 15f6055e299ad5b89345e533cc2192f4cc00f659 (v3.1.0 NDJSON) | Apache-2.0 | No |
+| nanoda_lib (nanoda_bin) | ammkrn/nanoda_lib 0da9f98feadd3a0a2ef4b3dbcf52a298a6fef929 | Apache-2.0 | No |
+
+Milestone 2 uses only Lean 4 `Init`. It does not use Mathlib or any other library, and it
+contains no third-party source files. See ATTRIBUTION.md.

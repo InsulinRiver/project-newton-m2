@@ -1,0 +1,18 @@
+# Lean / Lake build products
+.lake/
+build/
+*.olean
+*.ilean
+*.trace
+
+# Gate scratch directory and generated candidate copy
+.gate_work/
+/GateCandidate.lean
+
+# Kernel export and checker outputs
+*.ndjson
+nanoda_config.json
+
+# Editor and OS files
+*~
+.DS_Store
